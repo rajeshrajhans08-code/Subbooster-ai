@@ -1,0 +1,6 @@
+{
+  "name": "SubBoost AI",
+  "description": "Instantly increase YouTube channel subscribers for free with channel audit, viral hooks, SEO tag generator, community discovery exchange, and AI growth strategies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
